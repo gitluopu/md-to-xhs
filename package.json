@@ -1,0 +1,31 @@
+{
+  "name": "md-to-xhs",
+  "version": "1.0.0",
+  "description": "Render Markdown (--- page breaks) to 1080×1920 PNGs for Xiaohongshu",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "md-to-xhs": "bin/md-to-xhs.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "assets"
+  ],
+  "scripts": {
+    "render": "node bin/md-to-xhs.mjs -i note.md -o output"
+  },
+  "dependencies": {
+    "markdown-it": "^14.1.0",
+    "playwright": "^1.53.0"
+  },
+  "keywords": [
+    "markdown",
+    "xiaohongshu",
+    "playwright",
+    "png"
+  ],
+  "license": "MIT"
+}
