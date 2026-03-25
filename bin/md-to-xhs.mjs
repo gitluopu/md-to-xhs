@@ -26,7 +26,7 @@ function printHelp() {
   -i, --input <file>    输入 Markdown（默认 note.md）
   -o, --out <dir>       输出目录（默认 output）
   -w, --workspace <dir> 资源根目录：插图相对路径、输入相对路径均相对此目录（默认当前工作目录）
-  -t, --theme <name>    内置主题（默认 default）
+  -t, --theme <name>    内置主题（默认 cream）
   -c, --css <file>      自定义样式（优先级高于 -t）
   -h, --help            显示本说明
 
@@ -55,7 +55,7 @@ async function main() {
       input:     { type: "string",  short: "i", default: "note.md" },
       out:       { type: "string",  short: "o", default: "output" },
       workspace: { type: "string",  short: "w", default: process.cwd() },
-      theme:     { type: "string",  short: "t", default: "default" },
+      theme:     { type: "string",  short: "t", default: "cream" },
       css:       { type: "string",  short: "c" },
       help:      { type: "boolean", short: "h", default: false },
     },
